@@ -67,7 +67,7 @@ A peer-to-peer web platform facilitating location-based item sharing and rentals
 - **Tech:** Python, Django (MVT), Django ORM
 - **Highlights:** Scalable relational database models for user profiles and multi-category listings, plus search and geolocation-based filtering for fast nearby item discovery.
 
-#### 3. SafePost – AI Social Media Safety Reviewer *(BuildSprint, LatentForce – Aug 2026)*(https://github.com/Mahikubavat/Buildsprint)
+#### [3. SafePost – AI Social Media Safety Reviewer](https://github.com/Mahikubavat/Buildsprint) *(BuildSprint, LatentForce – Aug 2026)*
 Reviews and rewrites social media posts for safety and compliance using platform-aware AI analysis.
 - **Tech:** Next.js 14, TypeScript, Gemini API, Supabase Auth, MongoDB, Tailwind CSS
 - **Highlights:** Calculates risk scores, highlights risky phrases, suggests safer alternatives, and supports flexible local API key management.
