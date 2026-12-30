@@ -39,7 +39,6 @@ I'm a B.Tech Computer Engineering student at **Dharmsinh Desai University, Nadia
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
@@ -49,7 +48,6 @@ I'm a B.Tech Computer Engineering student at **Dharmsinh Desai University, Nadia
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
@@ -87,8 +85,7 @@ Reviews and rewrites social media posts for safety and compliance using platform
 
 <div align="center">
 
-![Mahi's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mahikubavat&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahikubavat&layout=compact&theme=tokyonight&hide_border=true)
+[![GitHub Streak](https://streak-stats.demolab.com?user=Mahikubavat&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 </div>
 
@@ -97,4 +94,3 @@ Reviews and rewrites social media posts for safety and compliance using platform
 <div align="center">
   <sub>Let's connect and build something great together! Feel free to reach out via <a href="https://www.linkedin.com/in/mahi-kubavat-206004342">LinkedIn</a> or <a href="mailto:mahikubavat5@gmail.com">email</a>.</sub>
 </div>
-```[cite: 1]
