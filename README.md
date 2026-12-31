@@ -16,7 +16,7 @@ Based in Surat, Gujarat, India
 
 ### 👨‍💻 About Me
 
-I'm a B.Tech Computer Engineering student at **Dharmsinh Desai University, Nadiad** (2024–Present, **9.28 CGPA**). I love turning ideas into scalable web applications and exploring how AI can solve everyday problems.
+I'm a B.Tech Computer Engineering student at **Dharmsinh Desai University, Nadiad** (2024–Present, **9.10 CGPA**). I love turning ideas into scalable web applications and exploring how AI can solve everyday problems.
 
 - 🔭 Currently building full-stack web apps and AI-powered tools
 - 🌱 Exploring **AI/ML**, modern web architectures, and **Data Structures & Algorithms**
